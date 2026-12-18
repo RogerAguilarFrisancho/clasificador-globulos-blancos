@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+dataset-master/
+dataset2-master/
+dataset_multi/
+descargas/
+IMAGENES DE PRUEBA/

@@ -1,0 +1,250 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.9331285024168202,
+    "train_acc": 0.6634023854362837,
+    "grad_norm": 5.801504123641784,
+    "val_loss": 0.5752267735789579,
+    "val_acc": 0.893574297188755,
+    "val_precision": 0.9141914788200305,
+    "val_recall": 0.8937743309199043,
+    "val_f1": 0.8895480635709391,
+    "val_recall_per_class": {
+      "EOSINOPHIL": 0.6212424849699398,
+      "LYMPHOCYTE": 1.0,
+      "MONOCYTE": 0.9818548387096774,
+      "NEUTROPHIL": 0.972
+    },
+    "lr_start": {
+      "head": 4.016064257028112e-06,
+      "backbone": 4.0160642570281125e-07
+    },
+    "lr_end": {
+      "head": 0.001,
+      "backbone": 0.0001
+    },
+    "overfit_gap_acc": -0.23017191175247131,
+    "epoch_time_sec": 70.65602111816406,
+    "train_samples_sec": 112.72924619799146,
+    "gpu_mem_alloc_mb": 192.89794921875,
+    "gpu_mem_peak_mb": 778.52587890625,
+    "improved": true
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.5099423793599954,
+    "train_acc": 0.9323289391086002,
+    "grad_norm": 3.338535189628601,
+    "val_loss": 0.40188837925114307,
+    "val_acc": 0.9874497991967871,
+    "val_precision": 0.9874946892510441,
+    "val_recall": 0.9874889779559118,
+    "val_f1": 0.987487437336986,
+    "val_recall_per_class": {
+      "EOSINOPHIL": 0.9779559118236473,
+      "LYMPHOCYTE": 1.0,
+      "MONOCYTE": 1.0,
+      "NEUTROPHIL": 0.972
+    },
+    "lr_start": {
+      "head": 0.001,
+      "backbone": 0.0001
+    },
+    "lr_end": {
+      "head": 0.0009509795896116974,
+      "backbone": 9.509795896116974e-05
+    },
+    "overfit_gap_acc": -0.05512086008818695,
+    "epoch_time_sec": 118.44497084617615,
+    "train_samples_sec": 67.24641783519964,
+    "gpu_mem_alloc_mb": 193.14990234375,
+    "gpu_mem_peak_mb": 778.52587890625,
+    "improved": true
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.43191408074957277,
+    "train_acc": 0.9760200878844947,
+    "grad_norm": 2.0985534310819633,
+    "val_loss": 0.39872107340628843,
+    "val_acc": 0.9884538152610441,
+    "val_precision": 0.9889846743295019,
+    "val_recall": 0.9884999999999999,
+    "val_f1": 0.9884829030482689,
+    "val_recall_per_class": {
+      "EOSINOPHIL": 1.0,
+      "LYMPHOCYTE": 1.0,
+      "MONOCYTE": 1.0,
+      "NEUTROPHIL": 0.954
+    },
+    "lr_start": {
+      "head": 0.0009509795896116974,
+      "backbone": 9.509795896116974e-05
+    },
+    "lr_end": {
+      "head": 0.0008136274519200731,
+      "backbone": 8.136274519200731e-05
+    },
+    "overfit_gap_acc": -0.012433727376549464,
+    "epoch_time_sec": 68.69307160377502,
+    "train_samples_sec": 115.95055824468743,
+    "gpu_mem_alloc_mb": 193.14990234375,
+    "gpu_mem_peak_mb": 778.52587890625,
+    "improved": true
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.40538840855133285,
+    "train_acc": 0.9850596359070936,
+    "grad_norm": 1.7342719264537934,
+    "val_loss": 0.37526048606179324,
+    "val_acc": 0.9984939759036144,
+    "val_precision": 0.9985089463220675,
+    "val_recall": 0.998496993987976,
+    "val_f1": 0.9984984744259684,
+    "val_recall_per_class": {
+      "EOSINOPHIL": 0.9939879759519038,
+      "LYMPHOCYTE": 1.0,
+      "MONOCYTE": 1.0,
+      "NEUTROPHIL": 1.0
+    },
+    "lr_start": {
+      "head": 0.0008136274519200731,
+      "backbone": 8.136274519200731e-05
+    },
+    "lr_end": {
+      "head": 0.0006151478623083756,
+      "backbone": 6.151478623083756e-05
+    },
+    "overfit_gap_acc": -0.013434339996520883,
+    "epoch_time_sec": 69.91619181632996,
+    "train_samples_sec": 113.92210864293179,
+    "gpu_mem_alloc_mb": 193.14990234375,
+    "gpu_mem_peak_mb": 778.52587890625,
+    "improved": true
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.3890648195785467,
+    "train_acc": 0.9919648462021343,
+    "grad_norm": 1.270691924784557,
+    "val_loss": 0.36408194731995763,
+    "val_acc": 0.9994979919678715,
+    "val_precision": 0.9995,
+    "val_recall": 0.9995,
+    "val_f1": 0.9994994994994995,
+    "val_recall_per_class": {
+      "EOSINOPHIL": 1.0,
+      "LYMPHOCYTE": 1.0,
+      "MONOCYTE": 1.0,
+      "NEUTROPHIL": 0.998
+    },
+    "lr_start": {
+      "head": 0.0006151478623083756,
+      "backbone": 6.151478623083756e-05
+    },
+    "lr_end": {
+      "head": 0.00039485213769162444,
+      "backbone": 3.9485213769162445e-05
+    },
+    "overfit_gap_acc": -0.007533145765737159,
+    "epoch_time_sec": 70.50869131088257,
+    "train_samples_sec": 112.96479699050452,
+    "gpu_mem_alloc_mb": 193.14990234375,
+    "gpu_mem_peak_mb": 778.52587890625,
+    "improved": true
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.37682202582978935,
+    "train_acc": 0.9954802259887006,
+    "grad_norm": 0.9968168812702938,
+    "val_loss": 0.36051478251874686,
+    "val_acc": 0.9994979919678715,
+    "val_precision": 0.9995,
+    "val_recall": 0.9995,
+    "val_f1": 0.9994994994994995,
+    "val_recall_per_class": {
+      "EOSINOPHIL": 1.0,
+      "LYMPHOCYTE": 1.0,
+      "MONOCYTE": 1.0,
+      "NEUTROPHIL": 0.998
+    },
+    "lr_start": {
+      "head": 0.00039485213769162444,
+      "backbone": 3.9485213769162445e-05
+    },
+    "lr_end": {
+      "head": 0.00019637254807992693,
+      "backbone": 1.9637254807992694e-05
+    },
+    "overfit_gap_acc": -0.0040177659791709175,
+    "epoch_time_sec": 70.53841233253479,
+    "train_samples_sec": 112.91719981520285,
+    "gpu_mem_alloc_mb": 193.14990234375,
+    "gpu_mem_peak_mb": 778.52587890625,
+    "improved": true
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.37096727314567085,
+    "train_acc": 0.9979912115505336,
+    "grad_norm": 0.8236054413050533,
+    "val_loss": 0.3583704546752225,
+    "val_acc": 1.0,
+    "val_precision": 1.0,
+    "val_recall": 1.0,
+    "val_f1": 1.0,
+    "val_recall_per_class": {
+      "EOSINOPHIL": 1.0,
+      "LYMPHOCYTE": 1.0,
+      "MONOCYTE": 1.0,
+      "NEUTROPHIL": 1.0
+    },
+    "lr_start": {
+      "head": 0.00019637254807992693,
+      "backbone": 1.9637254807992694e-05
+    },
+    "lr_end": {
+      "head": 5.902041038830258e-05,
+      "backbone": 5.902041038830258e-06
+    },
+    "overfit_gap_acc": -0.002008788449466392,
+    "epoch_time_sec": 70.08566236495972,
+    "train_samples_sec": 113.64663942995294,
+    "gpu_mem_alloc_mb": 193.14990234375,
+    "gpu_mem_peak_mb": 778.52587890625,
+    "improved": true
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.36903882966203205,
+    "train_acc": 0.9978656622724419,
+    "grad_norm": 0.7302360828502111,
+    "val_loss": 0.3572959982487093,
+    "val_acc": 1.0,
+    "val_precision": 1.0,
+    "val_recall": 1.0,
+    "val_f1": 1.0,
+    "val_recall_per_class": {
+      "EOSINOPHIL": 1.0,
+      "LYMPHOCYTE": 1.0,
+      "MONOCYTE": 1.0,
+      "NEUTROPHIL": 1.0
+    },
+    "lr_start": {
+      "head": 5.902041038830258e-05,
+      "backbone": 5.902041038830258e-06
+    },
+    "lr_end": {
+      "head": 1e-05,
+      "backbone": 1.0000000000000002e-06
+    },
+    "overfit_gap_acc": -0.002134337727558111,
+    "epoch_time_sec": 70.06602168083191,
+    "train_samples_sec": 113.67849649410022,
+    "gpu_mem_alloc_mb": 193.14990234375,
+    "gpu_mem_peak_mb": 778.52587890625,
+    "improved": true
+  }
+]

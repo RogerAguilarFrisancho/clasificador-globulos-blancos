@@ -1,0 +1,8 @@
+{
+  "class_names": [
+    "EOSINOPHIL",
+    "LYMPHOCYTE",
+    "MONOCYTE",
+    "NEUTROPHIL"
+  ]
+}

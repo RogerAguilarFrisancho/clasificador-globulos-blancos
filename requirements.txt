@@ -1,0 +1,10 @@
+# PyTorch: para GPU NVIDIA (RTX 3060 Ti) instala con CUDA antes o en lugar de esta l?nea:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+# La l?nea siguiente instala la versi?n CPU por defecto si no especificas ?ndice.
+torch>=2.0.0
+torchvision>=0.15.0
+Pillow>=9.0.0
+scikit-learn>=1.2.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+tqdm>=4.65.0
